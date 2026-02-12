@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Recast Designs Task</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Cart / Header -->
+      <header class="topbar">
+        <button class="cartBtn" id="cartBtn" aria-label="Open cart">
+          <span>Cart</span>
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cartCount" id="cartCount">0</span>
+        </button>
+      </header>
+
+      <!-- Product Section -->
+      <main class="home" id="productSection">
+        <!-- Left side -->
+        <section class="left" aria-label="Product Media">
+          <div class="picture">
+            <img id="mainImage" src="" alt="main image" class="mainImage" />
+          </div>
+
+          <div class="thumbs" id="thumbs"></div>
+        </section>
+
+        <!-- Right side-->
+        <section class="data" aria-label="Product Details">
+          <h1 class="title" id="productTitle"></h1>
+          <span class="price" id="productPrice"></span>
+
+          <p id="productDesc"></p>
+
+          <h3 class="subTitle">Piece Specifications</h3>
+          <p id="productSpecs"></p>
+
+          <div class="stats" id="stats"></div>
+
+          <div class="block">
+            <p class="block-title">Color</p>
+            <div class="swatches" id="colors"></div>
+          </div>
+
+          <div class="block">
+            <p class="block-title">Size</p>
+            <div class="sizes" id="sizes"></div>
+          </div>
+
+          <button class="add-btn" id="addMainToCart">Add To Cart</button>
+        </section>
+      </main>
+
+      <!-- Collection -->
+      <section class="collection" aria-label="Ring Collection">
+        <h2 class="collection-title">Ring Collection</h2>
+
+        <div class="collection-grid" id="collectionGrid"></div>
+
+        <button class="shop-btn" type="button">Shop Rings</button>
+      </section>
+    </div>
+
+    <!-- Cart  -->
+    <aside
+      class="cartDrawer"
+      id="cartDrawer"
+      aria-label="Cart Drawer"
+      aria-hidden="true"
+    >
+      <div class="cartPanel">
+        <div class="cartHeader">
+          <h3>Your Cart</h3>
+          <button class="iconBtn" id="closeCart" aria-label="Close cart">
+            ✕
+          </button>
+        </div>
+
+        <div class="cartList" id="cartList"></div>
+
+        <div class="cartFooter">
+          <div class="cartTotal">
+            <span>Total</span>
+            <strong id="cartTotal">$0</strong>
+          </div>
+          <button class="checkoutBtn" type="button">Checkout</button>
+        </div>
+      </div>
+      <div class="cartBackdrop" id="cartBackdrop"></div>
+    </aside>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
